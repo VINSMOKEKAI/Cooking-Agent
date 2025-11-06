@@ -1,0 +1,14 @@
+langchain
+langgraph
+langchain-community
+langchain-core
+langchain-ollama
+langchain-groq
+duckduckgo-search
+
+ddgs
+ipykernel
+python-dotenv
+
+fastapi
+uvicorn[standard]
